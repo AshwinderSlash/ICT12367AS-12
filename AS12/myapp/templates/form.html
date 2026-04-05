@@ -1,0 +1,8 @@
+<form method="POST">
+    {% csrf_token %}
+
+    <input type="text" name="name" placeholder="ชื่อ" value="{{ data.name }}">
+    <input type="number" name="age" placeholder="อายุ" value="{{ data.age }}">
+
+    <button type="submit">บันทึก</button>
+</form>
